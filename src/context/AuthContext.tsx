@@ -24,7 +24,7 @@ const DEFAULT_MEMBER_ACCOUNT: UserProfile = {
   id: 'usr_member_98421',
   email: 'alex.mercer@novashop.com',
   fullName: 'Alex Mercer',
-  phone: '+1 (555) 234-5678',
+  phone: '+234 803 123 4567',
   avatarUrl: 'https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=400&auto=format&fit=crop&q=80',
   gender: 'prefer_not_to_say',
   birthDate: '1995-06-15',
@@ -104,7 +104,7 @@ export const AuthProvider: React.FC<{ children: React.ReactNode }> = ({ children
         id: `usr_${Date.now()}`,
         email,
         fullName: email.split('@')[0].replace('.', ' ').replace(/^./, (s) => s.toUpperCase()),
-        phone: '+1 (555) 234-5678',
+        phone: '+234 803 123 4567',
         avatarUrl: DEFAULT_MEMBER_ACCOUNT.avatarUrl,
         createdAt: new Date().toISOString(),
       };

@@ -22,7 +22,7 @@ export default function ProfileSetupScreen() {
   const { user, updateProfile } = useAuth();
 
   const [fullName, setFullName] = useState(user?.fullName || '');
-  const [phone, setPhone] = useState(user?.phone || '+1 (555) 234-5678');
+  const [phone, setPhone] = useState(user?.phone || '+234 803 123 4567');
   const [avatarIndex, setAvatarIndex] = useState(0);
 
   const AVATAR_OPTIONS = [
@@ -115,7 +115,7 @@ export default function ProfileSetupScreen() {
               label="Phone Number"
               value={phone}
               onChangeText={setPhone}
-              placeholder="+1 (555) 000-0000"
+              placeholder="+234 800 000 0000"
               keyboardType="phone-pad"
               leftIcon={<Ionicons name="call-outline" size={20} color={COLORS.textMuted} />}
             />

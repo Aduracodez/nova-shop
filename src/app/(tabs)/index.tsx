@@ -96,7 +96,7 @@ export default function HomeScreen() {
           <Ionicons name="location-outline" size={16} color={COLORS.accent} />
           <Text style={styles.locationLabel}>Deliver to:</Text>
           <Text style={styles.locationValue} numberOfLines={1}>
-            742 Evergreen Terrace, New York, NY
+            15 Admiralty Way, Lekki Phase 1, Lagos
           </Text>
           <Ionicons name="chevron-forward" size={14} color={COLORS.textMuted} />
         </TouchableOpacity>

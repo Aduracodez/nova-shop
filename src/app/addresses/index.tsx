@@ -38,12 +38,12 @@ export default function AddressesScreen() {
     addAddress({
       title,
       recipientName,
-      phone: phone || '+1 (555) 000-0000',
+      phone: phone || '+234 803 123 4567',
       street,
       city,
-      state: state || 'NY',
+      state: state || 'Lagos',
       zipCode,
-      country: 'United States',
+      country: 'Nigeria',
       isDefault: addresses.length === 0,
     });
 
@@ -150,28 +150,28 @@ export default function AddressesScreen() {
               />
               <Input
                 label="Phone Number"
-                placeholder="+1 (555) 234-5678"
+                placeholder="+234 803 123 4567"
                 value={phone}
                 onChangeText={setPhone}
                 keyboardType="phone-pad"
               />
               <Input
                 label="Street Address"
-                placeholder="Street name & house/apartment number"
+                placeholder="e.g. 15 Admiralty Way, Lekki Phase 1"
                 value={street}
                 onChangeText={setStreet}
               />
               <View style={styles.formRow}>
                 <Input
                   label="City"
-                  placeholder="New York"
+                  placeholder="Lekki"
                   value={city}
                   onChangeText={setCity}
                   containerStyle={{ flex: 1, marginRight: 8 }}
                 />
                 <Input
                   label="State"
-                  placeholder="NY"
+                  placeholder="Lagos"
                   value={state}
                   onChangeText={setState}
                   containerStyle={{ width: 80 }}
